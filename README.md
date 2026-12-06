@@ -1,3 +1,5 @@
+> **Status: archived (2026-12-06).** Development is paused as part of a focus plan: only idea-radar, robrunwipe and one paid product stay active. Code and data are kept; nothing was deleted.
+
 # Recent Codes
 
 Unofficial fan site that lists only verifiable official game redeem codes, with newest game launches first.
